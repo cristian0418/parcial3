@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\MiApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\data\\personadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\data\\personadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|c:\\users\\asus\\source\\repos\\miapi\\miapi\\migrations\\20260526213405_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3296CF-8EE9-438B-806A-2B8B097F932E}|MiApi\\MiApi.csproj|solutionrelative:miapi\\migrations\\20260526213405_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Data\\PersonaDbContext.cs",
+              "RelativeDocumentMoniker": "MiApi\\Data\\PersonaDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Data\\PersonaDbContext.cs",
+              "RelativeToolTip": "MiApi\\Data\\PersonaDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T23:43:54.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "MiApi\\Controllers\\PersonasController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "MiApi\\Controllers\\PersonasController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T23:37:07.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MiApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MiApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T21:41:48.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Program.cs",
+              "RelativeDocumentMoniker": "MiApi\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Program.cs",
+              "RelativeToolTip": "MiApi\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:26:07.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "MiApi\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "MiApi\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:29:15.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "MiApi\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "MiApi\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:27:29.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MiApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MiApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:21:39.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Models\\Persona.cs",
+              "RelativeDocumentMoniker": "MiApi\\Models\\Persona.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Models\\Persona.cs",
+              "RelativeToolTip": "MiApi\\Models\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T23:35:30.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\appsettings.json",
+              "RelativeDocumentMoniker": "MiApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\appsettings.json",
+              "RelativeToolTip": "MiApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T21:23:31.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "MiApi\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Models\\Categoria.cs",
+              "RelativeToolTip": "MiApi\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:20:22.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "MiApi\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Models\\Producto.cs",
+              "RelativeToolTip": "MiApi\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:20:56.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260526213405_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Migrations\\20260526213405_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MiApi\\Migrations\\20260526213405_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\MiApi\\MiApi\\Migrations\\20260526213405_InitialCreate.cs",
+              "RelativeToolTip": "MiApi\\Migrations\\20260526213405_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T21:34:05.425Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

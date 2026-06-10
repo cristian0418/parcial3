@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\components",
+    "\\src\\app\\models",
+    "\\src\\app\\models\\layout",
+    "\\src\\app\\models\\services"
+  ],
+  "SelectedNode": "\\src\\app\\models\\layout\\navbar.component.scss",
+  "PreviewInSolutionExplorer": false
+}
